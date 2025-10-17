@@ -1,0 +1,9 @@
+{
+    "name": "temperature-converter",
+    "version": "1.0.0",
+    "description": "A simple temperature converter",
+    "main": "converter.js",
+    "scripts": {
+        "test": "node test.js"
+    }
+}
